@@ -1,4 +1,4 @@
-# Naturalis Internship CHANGELOG
+# Internship Naturalis CHANGELOG
 ## [Unreleased]
 ### Development build
 #### Added
@@ -14,7 +14,7 @@
 - A UMI isolation section in `docs/DESCRIPTION.md`, so every tool is
   described.
 - A standard licence notice in `.env-dev`.
-- Blackbook's `Makefile.common`, providing shared help, Docker listing,
+- Boom Blackbook's `Makefile.common`, providing shared help, Docker listing,
   Black formatting, and Python cache-cleanup targets.
 - A public BioContainers image in every Galaxy tool XML file, so nothing has
   to be installed on the Galaxy server. `docs/INSTALL.md` explains how to
@@ -37,7 +37,7 @@
 - Updated the documentation and README files to reflect the new repository
   structure and files, clarify development intentions, and provide more
   information about the tools.
-- Replaced the main licence with Blackbook's reusable version: updated the
+- Replaced the main licence with Boom Blackbook's reusable version: updated the
   years to 2025-2026, made ownership more specific, excluded third-party
   materials, and changed the contact address to `contact@boom.frl`.
 - Replaced full licence blocks with one-line notices referring to
@@ -62,8 +62,8 @@
 - Moved the environment values to `.env-dev`, with `.env` as a relative
   symlink, and removed `VERSION`.
 - Replaced the Naturalis logo with an original cartoon logo in
-  `img/naturalis-internship.png`, matching the Blackbook, GO-VIRAL, and
-  Minecraft Server logos.
+  `img/internship-naturalis.png`, matching the Boom Blackbook, Internship
+  GO-VIRAL, and Boom Minecraft Server logos.
 - Merged `xml/` into `tools/`, so every Galaxy tool XML file sits next to its
   script, and removed `xml/README.md`.
 - Renamed the tool files, scripts, and tool ids to lower case, with hyphens

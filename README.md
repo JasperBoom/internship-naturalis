@@ -1,5 +1,5 @@
-# Naturalis Internship
-<img src="./img/naturalis-internship.png" alt="Naturalis Internship logo"
+# Internship Naturalis
+<img src="./img/internship-naturalis.png" alt="Internship Naturalis logo"
      width="300">
 
 This repository contains the Galaxy tools and documentation created during my

@@ -1,4 +1,4 @@
-# Naturalis Internship docs
+# Internship Naturalis docs
 These tools were made for the Naturalis Galaxy instance, mainly for
 metabarcoding analysis. They use existing software packages or custom scripts
 to provide the required functionality. Some input formats are specific to

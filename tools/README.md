@@ -1,4 +1,4 @@
-# Naturalis Internship tools
+# Internship Naturalis tools
 This folder contains the Galaxy tools created during the 2018 Naturalis
 internship. Every tool has a Galaxy tool XML file, which defines the inputs,
 outputs, command, and help text that Galaxy shows. Tools that need custom

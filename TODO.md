@@ -1,4 +1,4 @@
-# Naturalis Internship TODO
+# Internship Naturalis TODO
 ## Current
 - Request the three BioContainers images below. Until their respective
   images exist, Galaxy cannot run PRINSEQ Analysis, UMI isolation, Metadata,

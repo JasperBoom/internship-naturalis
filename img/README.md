@@ -1,4 +1,4 @@
-# Naturalis Internship img
+# Internship Naturalis img
 This folder contains image assets used by this repository, primarily for
 documentation and project branding.
 

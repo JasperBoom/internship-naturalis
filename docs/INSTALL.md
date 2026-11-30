@@ -1,4 +1,4 @@
-# Naturalis Internship docs INSTALL
+# Internship Naturalis docs INSTALL
 ## Galaxy With Containers
 Every tool XML file names a public BioContainers image, so Galaxy only needs
 to run jobs in Docker or Singularity containers. Nothing else has to be
