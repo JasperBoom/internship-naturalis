@@ -43,4 +43,4 @@ tooling remains available in one place for reference and continuity.
 
 --------------------
 
-Copyright 2025-2026 Jasper Boom. All rights reserved. See LICENSE.md.
+Copyright 2018-2026 Jasper Boom. All rights reserved. See LICENSE.md.

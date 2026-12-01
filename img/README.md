@@ -4,4 +4,4 @@ documentation and project branding.
 
 --------------------
 
-Copyright 2025-2026 Jasper Boom. All rights reserved. See LICENSE.md.
+Copyright 2018-2026 Jasper Boom. All rights reserved. See LICENSE.md.
