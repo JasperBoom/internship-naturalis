@@ -11,19 +11,19 @@ in a container and nothing has to be installed on the Galaxy server. The XML
 files follow the structure and style of the tools in infra-docker-galaxy.
 Three images still have to be built; see [TODO.md](../TODO.md).
 
-Tool                  | XML file                                               | Script                                               | Software
---------------------- | ------------------------------------------------------ | ---------------------------------------------------- | --------------------------
-CutAdapt              | [cutadapt.xml](cutadapt.xml)                           |                                                      | CutAdapt
-FASTQ to FASTA        | [fastq-to-fasta.xml](fastq-to-fasta.xml)               |                                                      | GNU Awk
-FastQC                | [fastqc.xml](fastqc.xml)                               |                                                      | FastQC
-Metadata              | [metadata.xml](metadata.xml)                           | [metadata.py](metadata.py)                           | Python, pandas, curl
-Phyloseq Analysis     | [phyloseq-analysis.xml](phyloseq-analysis.xml)         | [phyloseq-analysis.r](phyloseq-analysis.r)           | R, Phyloseq
-PRINSEQ Analysis      | [prinseq-analysis.xml](prinseq-analysis.xml)           |                                                      | PRINSEQ
-PRINSEQ Trimmer       | [prinseq-trimmer.xml](prinseq-trimmer.xml)             |                                                      | PRINSEQ
-Read Count            | [read-count.xml](read-count.xml)                       |                                                      | GNU Awk
-Scientific Name       | [scientific-name.xml](scientific-name.xml)             | [scientific-name.py](scientific-name.py)             | Python, pandas
-Taxonomic Accumulator | [taxonomic-accumulator.xml](taxonomic-accumulator.xml) | [taxonomic-accumulator.py](taxonomic-accumulator.py) | Python, pandas, XlsxWriter
-UMI isolation         | [umi-isolation.xml](umi-isolation.xml)                 | [umi-isolation.py](umi-isolation.py)                 | Python, VSEARCH
+Tool                     | XML file                                               | Script                                               | Software
+------------------------ | ------------------------------------------------------ | ---------------------------------------------------- | --------------------------------
+CutAdapt                 | [cutadapt.xml](cutadapt.xml)                           |                                                      | CutAdapt
+FASTQ to<br>FASTA        | [fastq-to-fasta.xml](fastq-to-fasta.xml)               |                                                      | GNU Awk
+FastQC                   | [fastqc.xml](fastqc.xml)                               |                                                      | FastQC
+Metadata                 | [metadata.xml](metadata.xml)                           | [metadata.py](metadata.py)                           | Python,<br>pandas,<br>curl
+Phyloseq<br>Analysis     | [phyloseq-analysis.xml](phyloseq-analysis.xml)         | [phyloseq-analysis.r](phyloseq-analysis.r)           | R, Phyloseq
+PRINSEQ<br>Analysis      | [prinseq-analysis.xml](prinseq-analysis.xml)           |                                                      | PRINSEQ
+PRINSEQ<br>Trimmer       | [prinseq-trimmer.xml](prinseq-trimmer.xml)             |                                                      | PRINSEQ
+Read Count               | [read-count.xml](read-count.xml)                       |                                                      | GNU Awk
+Scientific<br>Name       | [scientific-name.xml](scientific-name.xml)             | [scientific-name.py](scientific-name.py)             | Python,<br>pandas
+Taxonomic<br>Accumulator | [taxonomic-accumulator.xml](taxonomic-accumulator.xml) | [taxonomic-accumulator.py](taxonomic-accumulator.py) | Python,<br>pandas,<br>XlsxWriter
+UMI<br>isolation         | [umi-isolation.xml](umi-isolation.xml)                 | [umi-isolation.py](umi-isolation.py)                 | Python,<br>VSEARCH
 
 Galaxy collections replace the zip files that the internship tools used.
 FastQC, PRINSEQ Analysis, Read Count, and Taxonomic Accumulator accept a
