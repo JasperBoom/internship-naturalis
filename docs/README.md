@@ -5,9 +5,9 @@ to provide the required functionality. Some input formats are specific to
 Naturalis Galaxy and depend on other software packages used by Naturalis.
 
 ## Documentation Overview
-- [Description](DESCRIPTION.md)
+- [Description](description.md)
   - A short description of every tool, including the accepted input formats.
-- [Install](INSTALL.md)
+- [Install](install.md)
   - How to add the tools to Galaxy, and the software that was installed on
     the internship Galaxy server.
 

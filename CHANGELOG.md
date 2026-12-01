@@ -11,13 +11,13 @@
 - A logo for the repository. Found in `img/`.
 - A table of contents in the root README linking to all Markdown files.
 - A documentation overview in `docs/README.md`.
-- A UMI isolation section in `docs/DESCRIPTION.md`, so every tool is
+- A UMI isolation section in `docs/description.md`, so every tool is
   described.
 - A standard licence notice in `.env-dev`.
 - Boom Blackbook's `Makefile.common`, providing shared help, Docker listing,
   Black formatting, and Python cache-cleanup targets.
 - A public BioContainers image in every Galaxy tool XML file, so nothing has
-  to be installed on the Galaxy server. `docs/INSTALL.md` explains how to
+  to be installed on the Galaxy server. `docs/install.md` explains how to
   add the tools to Galaxy.
 - Galaxy list collections as input for FastQC, PRINSEQ Analysis, Read Count,
   and Taxonomic Accumulator, replacing zip files. Galaxy runs the other tools
@@ -133,6 +133,8 @@
   clarified which OTU column headers should start with "#".
 - Removed the XML regression-test definitions and instructions after their
   input files were removed.
+- Renamed the two documentation files to lower case, as `docs/description.md`
+  and `docs/install.md`.
 
 #### Notes
 - The external tools that the Galaxy tools call, such as PRINSEQ, FastQC,
