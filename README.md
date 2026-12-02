@@ -27,8 +27,8 @@ both technically and professionally.
 - [TODO.md](TODO.md)
 - docs/
   - [README.md](docs/README.md)
-  - [description.md](docs/description.md)
-  - [install.md](docs/install.md)
+  - [DESCRIPTION.md](docs/DESCRIPTION.md)
+  - [INSTALL.md](docs/INSTALL.md)
 - img/
   - [README.md](img/README.md)
 - tools/
