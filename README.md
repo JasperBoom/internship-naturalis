@@ -18,9 +18,6 @@ command-line development.
 The internship was carried out in collaboration with Leiden University Medical
 Center (LUMC), in the context of research related to hay fever and pollen.
 
-It was an enjoyable and valuable experience in which I learned a great deal,
-both technically and professionally.
-
 ## Table Of Contents
 - [CHANGELOG.md](CHANGELOG.md)
 - [LICENSE.md](LICENSE.md)
