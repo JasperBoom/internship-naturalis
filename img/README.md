@@ -1,6 +1,6 @@
 # Internship Naturalis img
-This folder contains image assets used by this repository, primarily for
-documentation and project branding.
+[internship-naturalis.png](internship-naturalis.png) is the illustration
+shown in the [main README](../README.md).
 
 --------------------
 
