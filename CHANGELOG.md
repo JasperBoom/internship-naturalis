@@ -14,8 +14,8 @@
 - A UMI isolation section in `docs/DESCRIPTION.md`, so every tool is
   described.
 - A standard licence notice in `.env-dev`.
-- Boom Blackbook's `Makefile.common`, providing shared help, Docker listing,
-  Black formatting, and Python cache-cleanup targets.
+- `Makefile.common` targets for help, Docker listings, Black formatting, and
+  Python cache cleanup.
 - A public BioContainers image in every Galaxy tool XML file, so nothing has
   to be installed on the Galaxy server. `docs/INSTALL.md` explains how to
   add the tools to Galaxy.
@@ -37,9 +37,8 @@
 - Updated the documentation and README files to reflect the new repository
   structure and files, clarify development intentions, and provide more
   information about the tools.
-- Replaced the main licence with Boom Blackbook's reusable version: updated the
-  years to 2018-2026, made ownership more specific, excluded third-party
-  materials, and changed the contact address to `contact@boom.frl`.
+- Updated the licence years to 2018-2026, clarified ownership, excluded
+  third-party materials, and changed the contact address to `contact@boom.frl`.
 - Replaced full licence blocks with one-line notices referring to
   `LICENSE.md`. Markdown files show the notice below a separator line.
 - Changed the creator email address in `umi-isolation.xml` to
@@ -62,8 +61,7 @@
 - Moved the environment values to `.env-dev`, with `.env` as a relative
   symlink, and removed `VERSION`.
 - Replaced the Naturalis logo with an original cartoon logo in
-  `img/internship-naturalis.png`, matching the Boom Blackbook, Internship
-  GO-VIRAL, and Boom Minecraft Server logos.
+  `img/internship-naturalis.png`.
 - Merged `xml/` into `tools/`, so every Galaxy tool XML file sits next to its
   script, and removed `xml/README.md`.
 - Renamed the tool files, scripts, and tool ids to lower case, with hyphens
@@ -80,11 +78,10 @@
   - `runFastQC` is now `fastqc`.
   - `runPrinseq` (`runPrinseqTrimmer.xml`) is now `prinseq-trimmer`.
   - `runTaxonomicAccumulator` is now `taxonomic-accumulator`.
-- Rewrote every Galaxy tool XML file in the structure and style of the
-  infra-docker-galaxy tools: comment blocks, sections, help text with
-  defaults and flags, EDAM topics and operations, citations, and output
-  labels named after the input. The display names are now the plain tool
-  names, such as "Metadata" and "PRINSEQ Analysis".
+- Standardised the comment blocks and sections in every Galaxy tool XML file.
+  The tool definitions document defaults and flags, list EDAM topics,
+  operations and citations, and label outputs after their inputs. Display
+  names now use plain tool names such as "Metadata" and "PRINSEQ Analysis".
 - Galaxy now calls CutAdapt, FastQC, PRINSEQ, and GNU Awk directly from the
   XML files. Deleted the Bash wrappers in `wrappers/`.
 - Replaced the ~2 GB shared Python container with a pending mulled image

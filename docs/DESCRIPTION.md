@@ -1,7 +1,7 @@
 # Internship Naturalis docs description
-Below is a description of all tools created during the Naturalis internship.
-These tools are designed for use in Galaxy. The tools with a Python or R
-script can also be used from the command line.
+This guide describes each Galaxy tool, the inputs it accepts and the outputs
+it produces. Tools with a Python or R script can also be run from the command
+line.
 
 ## Taxonomic Accumulator
 The Taxonomic Accumulator tool counts occurrences of identifications at each
